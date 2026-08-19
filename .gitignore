@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.cursor/
+.cursorrules/
+
+# App / OS
+.vrecord-windows.json
+*.mkv
+*.mov
+*.avi
+*.mxf
+*.mp4
+Thumbs.db
+.DS_Store
+
+# Local capture outputs
+captures/
+mediaarea/
+SDKs/
+docs/Blackmagic_Desktop_Video_14.2.3.dmg
+vrecord/
+
+# Sibling ffmpeg-ma Scoop/build repo (its own git root — do not nest-track)
+ffmpeg-ma-windows/
+vrecord-scoop-bucket/
